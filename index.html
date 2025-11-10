@@ -1,0 +1,343 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nivelle - Banking-as-a-Service Platform</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <div class="banner" id="topBanner">
+        <div class="banner-content">
+            <span class="banner-icon">🔷</span>
+            <span>What's new! We added new features for changelog 11.0. <a href="#">Learn more.</a></span>
+            <button class="banner-close" onclick="closeBanner()">×</button>
+        </div>
+    </div>
+
+    
+    <header class="header">
+        <nav class="navbar">
+            <div class="logo">
+                <div class="logo-icon">N</div>
+                <span class="logo-text">Nivelle</span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#">Products</a></li>
+                <li><a href="#">Services</a></li>
+                <li><a href="#">Resources</a></li>
+                <li><a href="#">Company</a></li>
+                <li><a href="#">Support</a></li>
+            </ul>
+            <div class="nav-buttons">
+                <a href="#" class="btn-login">Login</a>
+                <a href="#" class="btn-signup">Sign Up</a>
+            </div>
+            <div class="hamburger" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-left reveal">
+                    <div class="tag">
+                        <span>☰</span>
+                        <span>Banking-as-a-service platform</span>
+                    </div>
+                    <h1>Built Payment for Digital <span class="underline">Freelancers</span></h1>
+                    <p>Nivelle is a banking-as-a-service platform that has everything you need to grow your business. Thousands of entrepreneurs rely on us to build in minutes, launch in one week.</p>
+                    <a href="#" class="btn-primary">Open an Account →</a>
+                    <div class="trusted">
+                        <p>More than <span class="count-up" data-target="200">0</span>+ companies trusted us worldwide</p>
+                        <div class="company-logos">
+                            <div class="logo-item">AngelList</div>
+                            <div class="logo-item">novel</div>
+                            <div class="logo-item">Bridge</div>
+                            <div class="logo-item">Retirable</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-right reveal">
+                    <div class="chart-container">
+                        <div class="chart-box">
+                            <div class="chart-header">
+                                <span>📊</span>
+                                <h3>Spending Account</h3>
+                            </div>
+                            <div class="chart-graph">
+                                <svg viewBox="0 0 200 100" class="line-chart">
+                                    <polyline points="10,80 30,70 50,60 70,50 90,65 110,55 130,45 150,40 170,35 190,30" 
+                                              fill="none" stroke="#3b82f6" stroke-width="2"/>
+                                </svg>
+                                <div class="chart-labels">
+                                    <span>Jul</span>
+                                    <span>Aug</span>
+                                    <span>Sep</span>
+                                    <span>Oct</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="invoice-card">
+                            <h4>Invoice for Alexander</h4>
+                            <div class="invoice-amount">$1,879.00</div>
+                            <div class="invoice-due">Due Dec 25, 2022</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section class="solutions">
+        <div class="container">
+            <div class="solutions-header">
+                <button class="tag-btn">Our Solution</button>
+                <h2>Our Solutions For Your Embedded Finance Needs.</h2>
+                <p>Empower your users by building cards, accounts, payments, and lending products – as easy as plug-and-play.</p>
+            </div>
+            <div class="solutions-grid">
+                
+                <div class="solution-card reveal">
+                    <div class="card-photo-container">
+                        
+                        <img src="avery-evans-RJQE64NmC_o-unsplash.jpg" alt="Digital Banking Cards" class="card-photo" />
+                    </div>
+                    <h3>Digital Banking & Cards</h3>
+                    <p>Fully programmable, high-interchange debit cards for individuals and businesses.</p>
+                    <a href="#" class="card-link">Learn More →</a>
+                </div>
+
+                
+                <div class="solution-card reveal">
+                    <div class="card-photo-container">
+                    
+                        <img src="christian-dubovan-Y_x747Yshlw-unsplash.jpg" alt="Lending Cash Advance" class="card-photo" />
+                    </div>
+                    <h3>Lending</h3>
+                    <p>Offer consumer and SME loans to your customers in your own branding.</p>
+                    <a href="#" class="card-link">Learn More →</a>
+                </div>
+
+                
+                <div class="solution-card reveal">
+                    <div class="card-photo-container">
+                        
+                        <img src="cardmapr-nl-XH2JFgT4Abc-unsplash.jpg" alt="Payment Methods" class="card-photo" />
+                    </div>
+                    <h3>Payments</h3>
+                    <p>Send and receive ACH, checks, and more.</p>
+                    <a href="#" class="card-link">Learn More →</a>
+                </div>
+
+                
+                <div class="solution-card reveal">
+                    <div class="card-photo-container">
+                        
+                        <img src="austin-distel-744oGeqpxPQ-unsplash.jpg" alt="KYC Verification" class="card-photo" />
+                    </div>
+                    <h3>KYC Platform</h3>
+                    <p>Pellentesque quis id nec tortor velit ullamcorper elementum.</p>
+                    <a href="#" class="card-link">Learn More →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section class="bank-partners">
+        <div class="container">
+            <div class="section-header">
+                <button class="tag-btn">Bank Partners</button>
+                <h2>Fully Integrated with Multiple Banks</h2>
+                <p>We work closely with all bank partners to ensure compliance, oversight, and security.</p>
+            </div>
+            <div class="bank-logos-grid">
+                <div class="bank-logo-item reveal">
+                    <div class="bank-logo-image">
+                        <img src="icon/66fd4509c4d6e-Barclays.png" alt="Barclays logo">
+                    </div>
+                    <span class="bank-logo-name">Barclays</span>
+                </div>
+                <div class="bank-logo-item reveal">
+                    <div class="bank-logo-image">
+                        <img src="icon/660592469f4a0-HSBC.png" alt="HSBC logo">
+                    </div>
+                    <span class="bank-logo-name">HSBC</span>
+                </div>
+                <div class="bank-logo-item reveal">
+                    <div class="bank-logo-image">
+                        <img src="icon/670388ccb05f1-Snowflake.png" alt="Snowflake logo">
+                    </div>
+                    <span class="bank-logo-name">Snowflake</span>
+                </div>
+                <div class="bank-logo-item reveal">
+                    <div class="bank-logo-image">
+                        <img src="icon/66f178ec65112-Bank-of-America.png" alt="Bank of America logo">
+                    </div>
+                    <span class="bank-logo-name">Bank of America</span>
+                </div>
+                <div class="bank-logo-item reveal">
+                    <div class="bank-logo-image">
+                        <img src="icon/67063de333786-Citi-bank-Citigroup.png" alt="Citi logo">
+                    </div>
+                    <span class="bank-logo-name">Citi</span>
+                </div>
+                <div class="bank-logo-item reveal">
+                    <div class="bank-logo-image">
+                        <img src="icon/66fd2eb8e9e7b-Chase-Bank.png" alt="Chase logo">
+                    </div>
+                    <span class="bank-logo-name">Chase</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section class="resources">
+        <div class="container">
+            <div class="section-header">
+                <button class="tag-btn">Resources</button>
+                <h2>Explore Our Resources</h2>
+                <p>Navigate articles, whitepapers and thought leadership pieces to learn more about Nivelle.</p>
+            </div>
+            <div class="resources-grid">
+                
+                <div class="resource-card reveal" tabindex="0">
+                    <div class="resource-content">
+                        <div class="resource-meta">
+                            <span class="resource-tag">Product</span>
+                            <span class="resource-read-time">3 min read</span>
+                        </div>
+                        <h3 class="resource-title">How to reach the top of the digital wallet</h3>
+                        <p class="resource-date">December 07, 2022</p>
+                    </div>
+                </div>
+
+                
+                <div class="resource-card reveal" tabindex="0">
+                    <div class="resource-content">
+                        <div class="resource-meta">
+                            <span class="resource-tag">Company</span>
+                            <span class="resource-read-time">3 min read</span>
+                        </div>
+                        <h3 class="resource-title">How Nivelle works with multiple banks</h3>
+                        <p class="resource-date">December 06, 2022</p>
+                    </div>
+                </div>
+
+                
+                <div class="resource-card reveal" tabindex="0">
+                    <div class="resource-content">
+                        <div class="resource-meta">
+                            <span class="resource-tag">Company</span>
+                            <span class="resource-read-time">3 min read</span>
+                        </div>
+                        <h3 class="resource-title">Building fintech is still too hard: Introducing Nivelle</h3>
+                        <p class="resource-date">December 05, 2022</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                
+                <div class="footer-logo">
+                    <div class="footer-logo-container">
+                        <div class="footer-logo-icon">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M3 12C3 7.5 7.5 3 12 3C16.5 3 21 7.5 21 12C21 16.5 16.5 21 12 21C7.5 21 3 16.5 3 12Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M8 8C8 8 10 10 12 10C14 10 16 8 16 8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M8 12C8 12 10 14 12 14C14 14 16 12 16 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M8 16C8 16 10 18 12 18C14 18 16 16 16 16" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <span class="footer-logo-text">Nivelle</span>
+                    </div>
+                    <p class="footer-copyright">� 2022, Nivelle Technologies. Inc</p>
+                </div>
+
+                
+                <div class="footer-nav">
+                    <div class="footer-nav-column">
+                        <h4 class="footer-nav-title">Products</h4>
+                        <ul class="footer-nav-links">
+                            <li><a href="#">Business Banking</a></li>
+                            <li><a href="#">Consumer Banking</a></li>
+                            <li><a href="#">Digital Freelancers</a></li>
+                            <li><a href="#">Customers</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-nav-column">
+                        <h4 class="footer-nav-title">Resources</h4>
+                        <ul class="footer-nav-links">
+                            <li><a href="#">Guides</a></li>
+                            <li><a href="#">Blog</a></li>
+                            <li><a href="#">Roadmap</a></li>
+                            <li><a href="#">Compliance</a></li>
+                            <li><a href="#">Security</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-nav-column">
+                        <h4 class="footer-nav-title">Company</h4>
+                        <ul class="footer-nav-links">
+                            <li><a href="#">About Us</a></li>
+                            <li>
+                                <a href="#">Careers</a>
+                                <span class="hiring-badge">We're Hiring</span>
+                            </li>
+                            <li><a href="#">Terms</a></li>
+                            <li><a href="#">Privacy & Policy</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-nav-column">
+                        <h4 class="footer-nav-title">Supports</h4>
+                        <ul class="footer-nav-links">
+                            <li><a href="#">Get Help</a></li>
+                            <li><a href="#">FAQ</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
+
+            
+            <div class="footer-social-wrapper">
+                <div class="footer-social">
+                    <a href="#" class="social-icon" aria-label="LinkedIn">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M19 0H5C2.239 0 0 2.239 0 5V19C0 21.761 2.239 24 5 24H19C21.761 24 24 21.761 24 19V5C24 2.239 21.761 0 19 0ZM8 19H5V8H8V19ZM6.5 6.732C5.534 6.732 4.75 5.942 4.75 4.968C4.75 3.994 5.534 3.204 6.5 3.204C7.466 3.204 8.25 3.994 8.25 4.968C8.25 5.942 7.467 6.732 6.5 6.732ZM20 19H17V13.396C17 10.028 13 10.283 13 13.396V19H10V8H13V9.765C14.396 7.179 20 6.988 20 12.241V19Z"/>
+                        </svg>
+                    </a>
+                    <a href="#" class="social-icon" aria-label="Twitter">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M23 3C22.0424 3.67548 20.9821 4.19211 19.86 4.53C19.2577 3.83751 18.4573 3.34669 17.567 3.12393C16.6767 2.90117 15.7395 2.95718 14.8821 3.28446C14.0247 3.61174 13.2884 4.1944 12.773 4.95372C12.2575 5.71303 11.9877 6.61232 12 7.53V8.53C10.2426 8.57557 8.50127 8.18581 6.93101 7.39545C5.36074 6.60508 4.01032 5.43864 3 4C3 4 -1 13 8 17C5.94053 18.398 3.48716 19.099 1 19C10 24 21 19 21 7.5C20.9991 7.22145 20.9723 6.94359 20.92 6.67C21.9406 5.66349 22.6608 4.39271 23 3V3Z"/>
+                        </svg>
+                    </a>
+                    <a href="#" class="social-icon" aria-label="Facebook">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M24 12.073C24 5.405 18.627 0 12 0S0 5.405 0 12.073C0 18.1 4.388 23.094 10.125 24V15.563H7.078V12.073H10.125V9.413C10.125 6.387 11.917 4.716 14.658 4.716C15.97 4.716 17.344 4.951 17.344 4.951V7.923H15.83C14.34 7.923 13.875 8.853 13.875 9.808V12.073H17.203L16.671 15.563H13.875V24C19.612 23.094 24 18.1 24 12.073Z"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
